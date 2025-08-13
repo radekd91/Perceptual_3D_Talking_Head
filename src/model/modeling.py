@@ -324,6 +324,7 @@ class SpeechMeshTransformer(nn.Module):
                  depth_audio=12,
                  num_heads_audio=12,
                  max_length=16,
+                 **kwargs,
                  ):
         super().__init__()
 
